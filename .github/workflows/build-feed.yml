@@ -1,0 +1,47 @@
+name: Build RSS feed
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - data/models.json
+      - scripts/build-feed.mjs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-rss-feed
+  cancel-in-progress: false
+
+jobs:
+  build-feed:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate feed.xml
+        run: node scripts/build-feed.mjs
+
+      - name: Commit feed.xml when it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml
+          if git diff --staged --quiet; then
+            echo "feed.xml is unchanged."
+            exit 0
+          fi
+          git commit -m "Update RSS feed from data/models.json"
+          git push
