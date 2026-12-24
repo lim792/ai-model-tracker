@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
     <title>AI Model Tracker</title>
     <meta
       name="description"
@@ -18,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -26,125 +27,319 @@
   <body>
     <a class="skip-link" href="#catalogue">Skip to models</a>
 
-    <header class="site-header">
-      <div class="header-inner">
-        <div class="brand">
-          <p class="built-with">Built with Grok</p>
-          <h1>AI Model Tracker</h1>
-          <p class="tagline">
-            New AI models across text, voice, image and video, with prices and specs
-          </p>
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="./">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 28 28" width="28" height="28">
+              <rect width="28" height="28" rx="8" fill="#18181B" />
+              <rect x="6" y="7" width="16" height="2.4" rx="1.2" fill="#fff" />
+              <rect x="6" y="12.8" width="11" height="2.4" rx="1.2" fill="#A5B4FC" />
+              <rect x="6" y="18.6" width="14" height="2.4" rx="1.2" fill="#fff" />
+            </svg>
+          </span>
+          <span class="brand-name">AI Model Tracker</span>
+        </a>
+
+        <nav class="topbar-nav" aria-label="Other projects">
+          <a href="https://lim792.github.io/grok-changelog-watch/">Changelog Watch</a>
+          <a href="https://lim792.github.io/grok-polyglot-notes/">Polyglot Notes</a>
+          <a href="https://lim792.github.io/grok-fact-check-desk/">Fact Check Desk</a>
+          <a href="https://lim792.github.io/ai-price-finder/">Price Finder</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <button
+            type="button"
+            class="icon-btn projects-btn"
+            id="projects-btn"
+            aria-expanded="false"
+            aria-controls="projects-menu"
+          >
+            Projects
+          </button>
+          <a
+            class="icon-btn"
+            href="https://github.com/lim792/ai-model-tracker"
+            aria-label="View the repository on GitHub"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.05 10.05 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"
+              />
+            </svg>
+          </a>
         </div>
-        <div class="header-meta">
-          <p id="last-checked" class="last-checked">Last checked: loading…</p>
-          <a class="rss-link" href="feed.xml">Subscribe via RSS</a>
-        </div>
+      </div>
+      <div class="projects-menu" id="projects-menu" hidden>
+        <a href="https://lim792.github.io/grok-changelog-watch/">Grok Changelog Watch</a>
+        <a href="https://lim792.github.io/grok-polyglot-notes/">Grok Polyglot Notes</a>
+        <a href="https://lim792.github.io/grok-fact-check-desk/">Grok Fact Check Desk</a>
+        <a href="https://lim792.github.io/ai-model-tracker/" aria-current="page">AI Model Tracker</a>
+        <a href="https://lim792.github.io/ai-price-finder/">AI Price Finder</a>
       </div>
     </header>
 
-    <div id="demo-banner" class="demo-banner" hidden>
-      <strong>Example data.</strong>
-      The live catalogue is still empty, so these fictional Example Lab models are shown for layout only. They are not real releases.
-    </div>
+    <div class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Updated daily</p>
+          <h1>AI Model Tracker</h1>
+          <p class="tagline">
+            New AI models across text, voice, image and video, with prices and specs.
+          </p>
+          <p class="hero-meta">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="last-checked">Last checked: loading…</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span id="item-count">Loading catalogue…</span>
+          </p>
+        </div>
+        <a class="btn btn-secondary" href="feed.xml">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M6.18 17.82a2.18 2.18 0 1 1 0 4.36 2.18 2.18 0 0 1 0-4.36ZM4 4.44A15.56 15.56 0 0 1 19.56 20h-3.11A12.44 12.44 0 0 0 4 7.56V4.44Zm0 6.22A9.33 9.33 0 0 1 13.33 20h-3.11A6.22 6.22 0 0 0 4 13.78v-3.12Z"
+            />
+          </svg>
+          RSS feed
+        </a>
+      </section>
 
-    <section class="toolbar" aria-labelledby="filters-heading">
-      <h2 id="filters-heading" class="visually-hidden">Filter and sort models</h2>
-      <div class="toolbar-grid">
-        <label class="field search-field">
-          <span>Search</span>
-          <input
-            id="search"
-            type="search"
-            name="search"
-            placeholder="Name, maker, summary…"
-            autocomplete="off"
-          />
-        </label>
+      <section class="stat-strip" aria-label="Catalogue summary">
+        <article class="stat-card">
+          <p class="stat-label">Models tracked</p>
+          <p class="stat-value" id="stat-models">—</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Makers</p>
+          <p class="stat-value" id="stat-makers">—</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">This week</p>
+          <p class="stat-value" id="stat-week">—</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Open weights</p>
+          <p class="stat-value" id="stat-open">—</p>
+        </article>
+      </section>
 
-        <fieldset class="chip-set">
-          <legend>Type</legend>
-          <div id="type-filters" class="chips" role="group" aria-label="Filter by type"></div>
-        </fieldset>
+      <div id="demo-banner" class="notice notice-info" hidden>
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p>
+          <strong>Example data.</strong>
+          The live catalogue is still empty, so these fictional Example Lab models are shown for layout only. They are not real releases.
+        </p>
+      </div>
 
-        <label class="field">
-          <span>Maker</span>
-          <select id="maker-filter">
-            <option value="">All makers</option>
-          </select>
-        </label>
+      <section class="toolbar" aria-labelledby="filters-heading">
+        <h2 id="filters-heading" class="visually-hidden">Filter and sort models</h2>
 
-        <fieldset class="chip-set">
-          <legend>Openness</legend>
-          <div class="chips" role="group" aria-label="Filter by openness">
-            <button type="button" class="chip" data-openness="" aria-pressed="true">All</button>
-            <button type="button" class="chip" data-openness="Open weights" aria-pressed="false">
-              Open weights
+        <div class="toolbar-row toolbar-row-primary">
+          <label class="search-wrap">
+            <span class="visually-hidden">Search</span>
+            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                d="m20 20-3.5-3.5M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"
+              />
+            </svg>
+            <input
+              id="search"
+              type="search"
+              name="search"
+              placeholder="Search name, maker or summary"
+              autocomplete="off"
+            />
+            <button type="button" class="search-clear" id="search-clear" hidden aria-label="Clear search">
+              ×
             </button>
-            <button type="button" class="chip" data-openness="Closed" aria-pressed="false">Closed</button>
-          </div>
-        </fieldset>
+          </label>
 
-        <label class="field">
-          <span>Sort</span>
-          <select id="sort">
-            <option value="date-desc">Release date: newest</option>
-            <option value="date-asc">Release date: oldest</option>
-            <option value="price-asc">Price: low to high</option>
-            <option value="price-desc">Price: high to low</option>
-          </select>
-        </label>
+          <button
+            type="button"
+            class="btn btn-secondary filters-btn"
+            id="filters-btn"
+            aria-expanded="false"
+            aria-controls="filter-sheet"
+          >
+            Filters
+          </button>
 
-        <div class="toolbar-actions">
-          <button type="button" id="this-week" class="toggle" aria-pressed="false">This week</button>
-          <div class="view-toggle" role="group" aria-label="Catalogue view">
-            <button type="button" id="view-cards" class="toggle" aria-pressed="true">Cards</button>
-            <button type="button" id="view-table" class="toggle" aria-pressed="false">Table</button>
+          <div class="segmented view-toggle" role="radiogroup" aria-label="Catalogue view">
+            <button type="button" id="view-cards" role="radio" aria-checked="true">Cards</button>
+            <button type="button" id="view-table" role="radio" aria-checked="false">Table</button>
           </div>
         </div>
-      </div>
-      <p class="sort-note">
-        Price sort uses the published output price, or the input price when no output price is listed. Units differ by model type.
-      </p>
-    </section>
 
-    <main id="catalogue">
-      <div class="catalogue-head">
-        <p id="result-count" class="result-count" aria-live="polite">Loading catalogue…</p>
-      </div>
-      <div id="error-state" class="empty-state" hidden></div>
-      <div id="empty-state" class="empty-state" hidden>
-        No models match these filters.
-      </div>
-      <div id="card-view" class="card-grid"></div>
-      <div id="table-view" class="table-wrap" hidden>
-        <table>
-          <caption class="visually-hidden">
-            Compact comparison of matching models
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col">Model</th>
-              <th scope="col">Type</th>
-              <th scope="col">Maker</th>
-              <th scope="col">Released</th>
-              <th scope="col">Context</th>
-              <th scope="col">Max output</th>
-              <th scope="col">Price</th>
-              <th scope="col">Openness</th>
-              <th scope="col">Source</th>
-            </tr>
-          </thead>
-          <tbody id="table-body"></tbody>
-        </table>
-      </div>
-    </main>
+        <div class="toolbar-row">
+          <div
+            id="type-filters"
+            class="segmented type-segmented"
+            role="radiogroup"
+            aria-label="Filter by type"
+          >
+            <button type="button" role="radio" data-type="" aria-checked="true">All</button>
+            <button type="button" role="radio" data-type="Text" aria-checked="false">Text</button>
+            <button type="button" role="radio" data-type="Voice" aria-checked="false">Voice</button>
+            <button type="button" role="radio" data-type="Image" aria-checked="false">Image</button>
+            <button type="button" role="radio" data-type="Video" aria-checked="false">Video</button>
+            <button type="button" role="radio" data-type="Multimodal" aria-checked="false">Multimodal</button>
+          </div>
+        </div>
+
+        <div class="filter-sheet" id="filter-sheet">
+          <div class="filter-sheet-head">
+            <h2>Filters</h2>
+            <button type="button" class="icon-btn" id="filters-close" aria-label="Close filters">×</button>
+          </div>
+          <div class="toolbar-row toolbar-row-filters">
+            <label class="field">
+              <span>Maker</span>
+              <select id="maker-filter">
+                <option value="">All makers</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Openness</span>
+              <select id="openness-filter">
+                <option value="">All openness</option>
+                <option value="Open weights">Open weights</option>
+                <option value="Closed">Closed</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Sort</span>
+              <select id="sort">
+            <option value="date-desc">Newest first</option>
+            <option value="date-asc">Oldest first</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+              </select>
+            </label>
+
+            <button type="button" id="this-week" class="chip-toggle" aria-pressed="false">This week</button>
+          </div>
+          <p class="sort-note">
+            Price sort uses the published output price, or the input price when no output price is listed. Units differ by model type.
+          </p>
+        </div>
+      </section>
+
+      <main id="catalogue">
+        <div class="catalogue-head">
+          <p id="result-count" class="result-count" aria-live="polite">Loading catalogue…</p>
+          <button type="button" class="btn-ghost" id="reset-filters" hidden>Reset filters</button>
+        </div>
+
+        <div id="loading-state" class="card-grid" aria-hidden="true">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+
+        <div id="error-state" class="notice notice-error" hidden>
+          <span class="notice-icon" aria-hidden="true">!</span>
+          <div>
+            <p id="error-message">The catalogue could not be loaded.</p>
+            <button type="button" class="btn btn-secondary" id="retry-load">Try again</button>
+          </div>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <div class="empty-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22">
+              <path
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                d="m20 20-3.5-3.5M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"
+              />
+            </svg>
+          </div>
+          <h2>No models match these filters</h2>
+          <p>Try a different search, type or maker, or reset the filters to see the full catalogue.</p>
+          <button type="button" class="btn btn-secondary" id="empty-reset">Reset filters</button>
+        </div>
+
+        <div id="card-view" class="card-grid" hidden></div>
+
+        <div id="table-view" class="table-wrap" hidden>
+          <table>
+            <caption class="visually-hidden">Compact comparison of matching models</caption>
+            <thead>
+              <tr>
+                <th scope="col">Model</th>
+                <th scope="col">Type</th>
+                <th scope="col">Maker</th>
+                <th scope="col">Released</th>
+                <th scope="col" class="num">Context</th>
+                <th scope="col" class="num">Max output</th>
+                <th scope="col" class="num">Price</th>
+                <th scope="col">Openness</th>
+                <th scope="col">Source</th>
+              </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
 
     <footer class="site-footer">
-      <p>
-        Specifications and prices come from official announcements only. Unknown values stay unpublished.
-        <a href="https://github.com/lim792/ai-model-tracker">Source on GitHub</a>
-      </p>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <p class="footer-heading">About this site</p>
+          <p class="footer-title">AI Model Tracker</p>
+          <p>A daily catalogue of new AI model releases, with published prices and specs.</p>
+          <p>Data collected by a Grok Bot routine. Site built with Grok Build.</p>
+          <p>Specifications and prices come from official announcements only. Unknown values stay unpublished.</p>
+          <a href="https://github.com/lim792/ai-model-tracker">View the repository</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Projects</p>
+          <ul class="footer-links">
+            <li><a href="https://lim792.github.io/grok-changelog-watch/">Grok Changelog Watch</a></li>
+            <li><a href="https://lim792.github.io/grok-polyglot-notes/">Grok Polyglot Notes</a></li>
+            <li><a href="https://lim792.github.io/grok-fact-check-desk/">Grok Fact Check Desk</a></li>
+            <li>
+              <a href="https://lim792.github.io/ai-model-tracker/" aria-current="page">
+                AI Model Tracker <span class="visually-hidden">(you are here)</span>
+              </a>
+            </li>
+            <li><a href="https://lim792.github.io/ai-price-finder/">AI Price Finder</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Data</p>
+          <ul class="footer-links">
+            <li id="footer-checked">Last checked: loading…</li>
+            <li><a href="feed.xml">RSS feed</a></li>
+            <li><a href="https://github.com/lim792/ai-model-tracker/issues">Report an issue</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <p class="footer-heading">Links</p>
+          <ul class="footer-links">
+            <li><a href="https://github.com/lim792">GitHub profile</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">© 2026 lim792 · Made with care</p>
     </footer>
+
+    <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
 
     <noscript>
       <p class="empty-state">This catalogue needs JavaScript to filter and display models.</p>
