@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Model Tracker</title>
+    <meta
+      name="description"
+      content="New AI models across text, voice, image and video, with prices and specs."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="AI Model Tracker RSS"
+      href="feed.xml"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=IBM+Plex+Mono:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalogue">Skip to models</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <p class="built-with">Built with Grok</p>
+          <h1>AI Model Tracker</h1>
+          <p class="tagline">
+            New AI models across text, voice, image and video, with prices and specs
+          </p>
+        </div>
+        <div class="header-meta">
+          <p id="last-checked" class="last-checked">Last checked: loading…</p>
+          <a class="rss-link" href="feed.xml">Subscribe via RSS</a>
+        </div>
+      </div>
+    </header>
+
+    <div id="demo-banner" class="demo-banner" hidden>
+      <strong>Example data.</strong>
+      The live catalogue is still empty, so these fictional Example Lab models are shown for layout only. They are not real releases.
+    </div>
+
+    <section class="toolbar" aria-labelledby="filters-heading">
+      <h2 id="filters-heading" class="visually-hidden">Filter and sort models</h2>
+      <div class="toolbar-grid">
+        <label class="field search-field">
+          <span>Search</span>
+          <input
+            id="search"
+            type="search"
+            name="search"
+            placeholder="Name, maker, summary…"
+            autocomplete="off"
+          />
+        </label>
+
+        <fieldset class="chip-set">
+          <legend>Type</legend>
+          <div id="type-filters" class="chips" role="group" aria-label="Filter by type"></div>
+        </fieldset>
+
+        <label class="field">
+          <span>Maker</span>
+          <select id="maker-filter">
+            <option value="">All makers</option>
+          </select>
+        </label>
+
+        <fieldset class="chip-set">
+          <legend>Openness</legend>
+          <div class="chips" role="group" aria-label="Filter by openness">
+            <button type="button" class="chip" data-openness="" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-openness="Open weights" aria-pressed="false">
+              Open weights
+            </button>
+            <button type="button" class="chip" data-openness="Closed" aria-pressed="false">Closed</button>
+          </div>
+        </fieldset>
+
+        <label class="field">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="date-desc">Release date: newest</option>
+            <option value="date-asc">Release date: oldest</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+          </select>
+        </label>
+
+        <div class="toolbar-actions">
+          <button type="button" id="this-week" class="toggle" aria-pressed="false">This week</button>
+          <div class="view-toggle" role="group" aria-label="Catalogue view">
+            <button type="button" id="view-cards" class="toggle" aria-pressed="true">Cards</button>
+            <button type="button" id="view-table" class="toggle" aria-pressed="false">Table</button>
+          </div>
+        </div>
+      </div>
+      <p class="sort-note">
+        Price sort uses the published output price, or the input price when no output price is listed. Units differ by model type.
+      </p>
+    </section>
+
+    <main id="catalogue">
+      <div class="catalogue-head">
+        <p id="result-count" class="result-count" aria-live="polite">Loading catalogue…</p>
+      </div>
+      <div id="error-state" class="empty-state" hidden></div>
+      <div id="empty-state" class="empty-state" hidden>
+        No models match these filters.
+      </div>
+      <div id="card-view" class="card-grid"></div>
+      <div id="table-view" class="table-wrap" hidden>
+        <table>
+          <caption class="visually-hidden">
+            Compact comparison of matching models
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col">Type</th>
+              <th scope="col">Maker</th>
+              <th scope="col">Released</th>
+              <th scope="col">Context</th>
+              <th scope="col">Max output</th>
+              <th scope="col">Price</th>
+              <th scope="col">Openness</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Specifications and prices come from official announcements only. Unknown values stay unpublished.
+        <a href="https://github.com/lim792/ai-model-tracker">Source on GitHub</a>
+      </p>
+    </footer>
+
+    <noscript>
+      <p class="empty-state">This catalogue needs JavaScript to filter and display models.</p>
+    </noscript>
+    <script src="app.js"></script>
+  </body>
+</html>
