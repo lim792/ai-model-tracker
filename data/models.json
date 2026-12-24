@@ -1,1 +1,890 @@
-[]
+[
+  {
+    "id": "moonshot-kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "maker": "Moonshot AI",
+    "type": "Multimodal",
+    "release_date": "2026-12-22",
+    "summary": "Moonshot AI's first Flash model, a smaller model built for speed and cost efficiency in everyday work, with a 1M-token context window and native image and video inputs.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 0.3,
+      "output_usd": 1.2,
+      "notes": "Announced Kimi API price; the blog said API access and open weights would follow in the coming weeks. Cached input costs $0.006 per million tokens."
+    },
+    "availability": [
+      "App"
+    ],
+    "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "pricing_source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "anthropic-claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "maker": "Anthropic",
+    "type": "Multimodal",
+    "release_date": "2026-12-21",
+    "summary": "Anthropic's updated Opus model for complex coding, knowledge work and visual work, with stronger vision and spatial awareness than Opus 5.5.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 4,
+      "output_usd": 20,
+      "notes": "Same price as Opus 5.5. Fast mode on Google Cloud costs $8 input and $40 output per million tokens."
+    },
+    "availability": [
+      "API",
+      "App",
+      "Amazon Web Services",
+      "Google Cloud",
+      "Microsoft Foundry"
+    ],
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "pricing_source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "anthropic-claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "maker": "Anthropic",
+    "type": "Multimodal",
+    "release_date": "2026-12-21",
+    "summary": "Anthropic's updated Sonnet model for coding, analysis and visual work, now the default model on the free Claude plan.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 2,
+      "output_usd": 10,
+      "notes": "Same price per token as Sonnet 5.5."
+    },
+    "availability": [
+      "API",
+      "App",
+      "Amazon Web Services",
+      "Google Cloud",
+      "Microsoft Foundry"
+    ],
+    "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "pricing_source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "openai-gpt-live-1-2",
+    "name": "GPT-Live-1.2",
+    "maker": "OpenAI",
+    "type": "Voice",
+    "release_date": "2026-12-18",
+    "summary": "OpenAI's full-duplex voice model that can listen, speak and see live video from a caller's camera at the same time.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "audio",
+      "text",
+      "video"
+    ],
+    "outputs": [
+      "audio",
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per minute of audio",
+      "input_usd": null,
+      "output_usd": 0.05,
+      "notes": "$0.05 per active minute for audio, $0.07 per minute while sharing video, and $0.02 per standby minute. Backend model and tool usage is billed separately."
+    },
+    "availability": [
+      "API",
+      "App"
+    ],
+    "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "pricing_source_url": "https://developers.openai.com/api/docs/models/gpt-live-1.2",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-helium",
+    "name": "Gemini Helium",
+    "maker": "Google DeepMind",
+    "type": "Multimodal",
+    "release_date": "2026-12-18",
+    "summary": "Google's generally available Gemini model for high-volume workloads, parallel subagents, computer use and coding, with a unified 1M-token context window.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 1.5,
+      "output_usd": 7.5,
+      "notes": "Output price includes thinking tokens. Maximum output is 65,536 by default and up to 1,048,576 shared across the unified context window."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "maker": "Mistral AI",
+    "type": "Multimodal",
+    "release_date": "2026-12-17",
+    "summary": "An open-weight mixture-of-experts model from Mistral AI and NVIDIA with 422B total and 24B active parameters, aimed at agentic and coding workloads.",
+    "openness": "Open weights",
+    "licence": "Mistral Ecosystem Open-Weight 5 licence",
+    "parameters": "422B total, 24B active",
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 0.21,
+      "output_usd": 0.6,
+      "notes": "Preview pricing. Cached input costs $0.025 per million tokens."
+    },
+    "availability": [
+      "API",
+      "Open weights download"
+    ],
+    "source_url": "https://mistral.ai/news/mistral-5/",
+    "pricing_source_url": "https://mistral.ai/news/mistral-5/",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "maker": "Mistral AI",
+    "type": "Multimodal",
+    "release_date": "2026-12-17",
+    "summary": "An open-weight mixture-of-experts model from Mistral AI and NVIDIA with 95B total and 7B active parameters, small enough to run on a single GPU.",
+    "openness": "Open weights",
+    "licence": "Mistral Ecosystem Open-Weight 5 licence",
+    "parameters": "95B total, 7B active",
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 0.105,
+      "output_usd": 0.3,
+      "notes": "Preview pricing. Cached input costs $0.0125 per million tokens."
+    },
+    "availability": [
+      "API",
+      "Open weights download"
+    ],
+    "source_url": "https://mistral.ai/news/mistral-5/",
+    "pricing_source_url": "https://mistral.ai/news/mistral-5/",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "meta-muse-video-2",
+    "name": "Muse Video 2",
+    "maker": "Meta",
+    "type": "Video",
+    "release_date": "2026-12-16",
+    "summary": "Meta's video generation and editing model that creates clips of up to 30 seconds with audio synchronised to the picture.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "video",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "App",
+      "API"
+    ],
+    "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "pricing_source_url": null,
+    "added": "2026-12-24"
+  },
+  {
+    "id": "meta-muse-image-2",
+    "name": "Muse Image 2",
+    "maker": "Meta",
+    "type": "Image",
+    "release_date": "2026-12-16",
+    "summary": "Meta's image generation and editing model for portraits, products, posters and illustrations with improved realism.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "image"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "App",
+      "API"
+    ],
+    "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "pricing_source_url": null,
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-live-1",
+    "name": "Gemini Live 1",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-16",
+    "summary": "Google's generally available real-time conversational audio and video model, supporting more than 70 languages and over 2,000 preset voices.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputs": [
+      "audio",
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 3,
+      "output_usd": 12,
+      "notes": "Audio rates: $3.00 input and $12.00 output per million tokens, about $0.005 and $0.018 per minute. Text input is $0.75 and text output $4.50 per million tokens."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-1",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-live-duplex-1",
+    "name": "Gemini Live Duplex 1",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-16",
+    "summary": "Google's full-duplex audio-visual model that listens, sees live camera or screen video and speaks on one continuous timeline, released on v1beta.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "audio",
+      "video",
+      "text"
+    ],
+    "outputs": [
+      "audio",
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per minute of audio",
+      "input_usd": null,
+      "output_usd": 0.09,
+      "notes": "$0.09 per minute of audio, $0.105 per minute with video, $0.02 per standby minute, billed per second. Beta release."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-live-duplex-1",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "elevenlabs-dubbing-v2-5",
+    "name": "Eleven Dubbing v2.5",
+    "maker": "ElevenLabs",
+    "type": "Voice",
+    "release_date": "2026-12-15",
+    "summary": "ElevenLabs' dubbing model that keeps the original speaker's emotion and performance across more than 90 languages and can dub singing.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "audio",
+      "video"
+    ],
+    "outputs": [
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per minute of audio",
+      "input_usd": null,
+      "output_usd": 2.2,
+      "notes": "API price listed for Dubbing v2.5 / v2."
+    },
+    "availability": [
+      "API",
+      "App"
+    ],
+    "source_url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+    "pricing_source_url": "https://elevenlabs.io/pricing/api",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-lyria-4",
+    "name": "Lyria 4",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-15",
+    "summary": "Google's generally available music generation and editing model for 48 kHz stereo songs of roughly 45 seconds to 5 minutes, with instrumental references and stem editing.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "audio"
+    ],
+    "outputs": [
+      "audio",
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per song",
+      "input_usd": null,
+      "output_usd": 0.1,
+      "notes": "$0.10 per request, including each edit turn. Paid tier only."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#lyria-4",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "pixverse-v7",
+    "name": "PixVerse V7",
+    "maker": "PixVerse",
+    "type": "Video",
+    "release_date": "2026-12-15",
+    "summary": "PixVerse's flagship video model with a beta mode for up to 60 seconds of continuous video with native audio, timing control to 0.1 seconds and multi-reference generation.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputs": [
+      "video",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "App",
+      "API"
+    ],
+    "source_url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+    "pricing_source_url": null,
+    "added": "2026-12-24"
+  },
+  {
+    "id": "kuaishou-kling-4-5-preview",
+    "name": "Kling 4.5 Preview",
+    "maker": "Kuaishou",
+    "type": "Video",
+    "release_date": "2026-12-14",
+    "summary": "A preview of Kuaishou's Kling 4.5 video model that generates up to 45 seconds in one pass with upgraded dialogue, music and sound effects, open to subscribers.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "video",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "App",
+      "API (select enterprise customers and developers)"
+    ],
+    "source_url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+    "pricing_source_url": null,
+    "added": "2026-12-24"
+  },
+  {
+    "id": "openai-gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "maker": "OpenAI",
+    "type": "Multimodal",
+    "release_date": "2026-12-11",
+    "summary": "OpenAI's flagship reasoning model for complex coding, visual design and research, which can take audio directly and inspect video through a tool.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1050000,
+    "max_output_tokens": 128000,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 8,
+      "output_usd": 40,
+      "notes": "Standard short-context rates. Above 272,000 input tokens, $16 input and $60 output. Batch is half price and Fast mode is double."
+    },
+    "availability": [
+      "API",
+      "App"
+    ],
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "pricing_source_url": "https://developers.openai.com/api/docs/pricing",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-transcribe-1",
+    "name": "Gemini Transcribe 1",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-10",
+    "summary": "Google's speech-to-text model for recordings of up to 8 hours, with word-level timestamps, speaker labels and support for up to 93 languages.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "audio"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 1.25,
+      "output_usd": 7.5,
+      "notes": "About $0.0032 per minute blended."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-transcribe-live-1",
+    "name": "Gemini Transcribe Live 1",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-10",
+    "summary": "Google's low-latency streaming speech-to-text model on the Live API, supporting 88 languages.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "audio"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 2.5,
+      "output_usd": 15,
+      "notes": "About $0.0064 per minute blended."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-live-1",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "black-forest-labs-flux-3-1-video",
+    "name": "FLUX 3.1 Video",
+    "maker": "Black Forest Labs",
+    "type": "Video",
+    "release_date": "2026-12-09",
+    "summary": "Black Forest Labs' video model that combines images, clips and audio in one request to generate video with sound while keeping characters and products consistent.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "outputs": [
+      "video",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per second of video",
+      "input_usd": null,
+      "output_usd": 0.12,
+      "notes": "Quality mode, text or image to video at HD. Fast mode is $0.10 per second at HD. Higher resolutions and reference-to-video cost more, and a 25% discount runs until 6 January."
+    },
+    "availability": [
+      "API"
+    ],
+    "source_url": "https://bfl.ai/blog/flux-3-1-video",
+    "pricing_source_url": "https://bfl.ai/pricing",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-nano-banana-3",
+    "name": "Nano Banana 3",
+    "maker": "Google DeepMind",
+    "type": "Image",
+    "release_date": "2026-12-08",
+    "summary": "Google's image generation and editing model with native transparency, layer decomposition and output up to 8K resolution.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "image",
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 1.5,
+      "output_usd": 30,
+      "notes": "Image output is $30 per million tokens, about $0.0336 per 1K image, $0.0504 per 2K, $0.113 per 4K and $0.3402 per 8K."
+    },
+    "availability": [
+      "API",
+      "App",
+      "Google AI Studio"
+    ],
+    "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-magenta-realtime-3",
+    "name": "Magenta RealTime 3",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-08",
+    "summary": "An open-weights music model from Google that listens to a live audio stream and plays along in real time as accompaniment.",
+    "openness": "Open weights",
+    "licence": "CC BY 4.0 (weights), Apache 2.0 (code)",
+    "parameters": null,
+    "inputs": [
+      "audio",
+      "text"
+    ],
+    "outputs": [
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://magenta.withgoogle.com/magenta-realtime-3",
+    "pricing_source_url": null,
+    "added": "2026-12-24"
+  },
+  {
+    "id": "black-forest-labs-flux-3-1-image",
+    "name": "FLUX 3.1 Image",
+    "maker": "Black Forest Labs",
+    "type": "Image",
+    "release_date": "2026-12-03",
+    "summary": "Black Forest Labs' image generation and editing model built for speed, multiple reference images and mask-based edits.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "image"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per image",
+      "input_usd": null,
+      "output_usd": 0.015,
+      "notes": "Fast mode at 1 MP; quality mode is $0.030 per image at 1 MP. Input images are included."
+    },
+    "availability": [
+      "API"
+    ],
+    "source_url": "https://bfl.ai/blog/flux-3-1",
+    "pricing_source_url": "https://bfl.ai/blog/flux-3-1",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "alibaba-qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "maker": "Alibaba Qwen",
+    "type": "Multimodal",
+    "release_date": "2026-12-03",
+    "summary": "Alibaba's open-weight Qwen4 mixture-of-experts model with 35B total and 3B active parameters, text, image and video inputs, and a native 1M-token context window.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "35B total, 3B active",
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 0.06,
+      "output_usd": 0.36,
+      "notes": "Qwen Cloud price. Maximum output is 128K tokens, or 256K in thinking mode."
+    },
+    "availability": [
+      "API",
+      "Open weights download"
+    ],
+    "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "pricing_source_url": "https://www.qwencloud.com/models/qwen4-35b-a3b",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-4-live",
+    "name": "Gemini 4 Live",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-02",
+    "summary": "Google's real-time multimodal audio model with fast default responses, optional thinking levels and Proactive Video.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputs": [
+      "text",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 3,
+      "output_usd": 12,
+      "notes": "Audio rates: $3.00 input and $12.00 output per million tokens."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-live",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "google-gemini-4-live-translate",
+    "name": "Gemini 4 Live Translate",
+    "maker": "Google DeepMind",
+    "type": "Voice",
+    "release_date": "2026-12-02",
+    "summary": "Google's real-time speech-to-speech translation model covering more than 70 languages, with instant voice replication.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "audio"
+    ],
+    "outputs": [
+      "audio",
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 3.5,
+      "output_usd": 21,
+      "notes": "Audio rates; about $0.0368 per minute combined."
+    },
+    "availability": [
+      "API",
+      "Google AI Studio"
+    ],
+    "source_url": "https://ai.google.dev/gemini-api/docs/changelog",
+    "pricing_source_url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-live-translate",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "z-ai-glm-5-4",
+    "name": "GLM-5.4",
+    "maker": "Z.ai",
+    "type": "Multimodal",
+    "release_date": "2026-12-01",
+    "summary": "Z.ai's open-weight flagship model and its first built on a Loop Transformer architecture, aimed at coding and agent tasks, with image and video input and a 1M-token context window.",
+    "openness": "Open weights",
+    "licence": "GLM-5.4 Licence",
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 1.4,
+      "output_usd": 4.4,
+      "notes": "Cached input costs $0.26 per million tokens."
+    },
+    "availability": [
+      "API",
+      "Open weights download"
+    ],
+    "source_url": "https://docs.z.ai/guides/llm/glm-5.4",
+    "pricing_source_url": "https://docs.z.ai/guides/overview/pricing",
+    "added": "2026-12-24"
+  },
+  {
+    "id": "mistral-multimodal-embed",
+    "name": "Mistral Multimodal Embed (Clipstral)",
+    "maker": "Mistral AI",
+    "type": "Multimodal",
+    "release_date": "2026-11-30",
+    "summary": "An open-weight 1.2B-parameter embedding model from Mistral AI that maps images, videos and multilingual text into one shared embedding space for retrieval.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "1.2B",
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "pricing_source_url": null,
+    "added": "2026-12-24"
+  }
+]
