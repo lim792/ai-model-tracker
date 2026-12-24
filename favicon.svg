@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI Model Tracker">
-  <rect width="64" height="64" rx="12" fill="#1b1712"/>
-  <rect x="10" y="14" width="44" height="6" rx="2" fill="#f3ead7"/>
-  <rect x="10" y="26" width="30" height="6" rx="2" fill="#d9c7a3"/>
-  <rect x="10" y="38" width="38" height="6" rx="2" fill="#c45c26"/>
-  <circle cx="50" cy="44" r="6" fill="#7dcea0"/>
+  <rect width="64" height="64" rx="16" fill="#18181B"/>
+  <rect x="14" y="16" width="36" height="6" rx="3" fill="#FFFFFF"/>
+  <rect x="14" y="29" width="24" height="6" rx="3" fill="#A5B4FC"/>
+  <rect x="14" y="42" width="30" height="6" rx="3" fill="#FFFFFF"/>
 </svg>

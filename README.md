@@ -5,7 +5,7 @@ A public catalogue of new AI model releases across text, voice, image and video,
 - Live site: [https://lim792.github.io/ai-model-tracker/](https://lim792.github.io/ai-model-tracker/)
 - RSS feed: [https://lim792.github.io/ai-model-tracker/feed.xml](https://lim792.github.io/ai-model-tracker/feed.xml)
 
-The site is plain HTML, CSS and JavaScript. It needs no build step and no backend. GitHub Pages should serve the `main` branch from the repository root. There are no API keys in this project.
+The site is plain HTML, CSS and JavaScript. It needs no build step and no backend. GitHub Pages should serve the `main` branch from the repository root. There are no API keys in this project. The visual design follows the shared light-mode system in [`docs/DESIGN.md`](docs/DESIGN.md).
 
 Until the first real rows arrive, `data/models.json` is an empty array. The site then shows fictional Example Lab models from `data/demo-models.json` and a clear **Example data** banner.
 
