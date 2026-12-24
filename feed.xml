@@ -5,6 +5,223 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kimi K3.2 Flash (Moonshot AI)</title>
+      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
+      <guid isPermaLink="false">moonshot-kimi-k3-2-flash</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Moonshot AI. Price: $0.30 input / $1.20 output per 1M tokens. Context: 1M tokens. Moonshot AI&apos;s first Flash model, a smaller model built for speed and cost efficiency in everyday work, with a 1M-token context window and native image and video inputs.</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 (Anthropic)</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">anthropic-claude-opus-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Anthropic. Price: $4.00 input / $20.00 output per 1M tokens. Context: 1M tokens. Anthropic&apos;s updated Opus model for complex coding, knowledge work and visual work, with stronger vision and spatial awareness than Opus 5.5.</description>
+    </item>
+    <item>
+      <title>Claude Sonnet 5.6 (Anthropic)</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">anthropic-claude-sonnet-5-6</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Anthropic. Price: $2.00 input / $10.00 output per 1M tokens. Context: 1M tokens. Anthropic&apos;s updated Sonnet model for coding, analysis and visual work, now the default model on the free Claude plan.</description>
+    </item>
+    <item>
+      <title>Gemini Helium (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-helium</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Google DeepMind. Price: $1.50 input / $7.50 output per 1M tokens. Context: 1M tokens. Google&apos;s generally available Gemini model for high-volume workloads, parallel subagents, computer use and coding, with a unified 1M-token context window.</description>
+    </item>
+    <item>
+      <title>GPT-Live-1.2 (OpenAI)</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="false">openai-gpt-live-1-2</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: OpenAI. Price: $0.05 per minute of audio. Context: not published. OpenAI&apos;s full-duplex voice model that can listen, speak and see live video from a caller&apos;s camera at the same time.</description>
+    </item>
+    <item>
+      <title>Mistral 5 Flash (Mistral AI)</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="false">mistral-5-flash</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Mistral AI. Price: $0.21 input / $0.60 output per 1M tokens. Context: 1M tokens. An open-weight mixture-of-experts model from Mistral AI and NVIDIA with 422B total and 24B active parameters, aimed at agentic and coding workloads.</description>
+    </item>
+    <item>
+      <title>Mistral 5 Nano (Mistral AI)</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="false">mistral-5-nano</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Mistral AI. Price: $0.105 input / $0.30 output per 1M tokens. Context: 1M tokens. An open-weight mixture-of-experts model from Mistral AI and NVIDIA with 95B total and 7B active parameters, small enough to run on a single GPU.</description>
+    </item>
+    <item>
+      <title>Gemini Live 1 (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-live-1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $3.00 input / $12.00 output per 1M tokens. Context: not published. Google&apos;s generally available real-time conversational audio and video model, supporting more than 70 languages and over 2,000 preset voices.</description>
+    </item>
+    <item>
+      <title>Gemini Live Duplex 1 (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-live-duplex-1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $0.09 per minute of audio. Context: not published. Google&apos;s full-duplex audio-visual model that listens, sees live camera or screen video and speaks on one continuous timeline, released on v1beta.</description>
+    </item>
+    <item>
+      <title>Muse Image 2 (Meta)</title>
+      <link>https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/</link>
+      <guid isPermaLink="false">meta-muse-image-2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Image</category>
+      <description>Type: Image. Maker: Meta. Price: Price not published. Context: not published. Meta&apos;s image generation and editing model for portraits, products, posters and illustrations with improved realism.</description>
+    </item>
+    <item>
+      <title>Muse Video 2 (Meta)</title>
+      <link>https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/</link>
+      <guid isPermaLink="false">meta-muse-video-2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Video</category>
+      <description>Type: Video. Maker: Meta. Price: Price not published. Context: not published. Meta&apos;s video generation and editing model that creates clips of up to 30 seconds with audio synchronised to the picture.</description>
+    </item>
+    <item>
+      <title>Eleven Dubbing v2.5 (ElevenLabs)</title>
+      <link>https://elevenlabs.io/blog/eleven-dubbing-v2-5</link>
+      <guid isPermaLink="false">elevenlabs-dubbing-v2-5</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: ElevenLabs. Price: $2.20 per minute of audio. Context: not published. ElevenLabs&apos; dubbing model that keeps the original speaker&apos;s emotion and performance across more than 90 languages and can dub singing.</description>
+    </item>
+    <item>
+      <title>Lyria 4 (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-lyria-4</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $0.10 per song. Context: not published. Google&apos;s generally available music generation and editing model for 48 kHz stereo songs of roughly 45 seconds to 5 minutes, with instrumental references and stem editing.</description>
+    </item>
+    <item>
+      <title>PixVerse V7 (PixVerse)</title>
+      <link>https://pixverse.ai/en/blog/pixverse-unveils-v7</link>
+      <guid isPermaLink="false">pixverse-v7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Video</category>
+      <description>Type: Video. Maker: PixVerse. Price: Price not published. Context: not published. PixVerse&apos;s flagship video model with a beta mode for up to 60 seconds of continuous video with native audio, timing control to 0.1 seconds and multi-reference generation.</description>
+    </item>
+    <item>
+      <title>Kling 4.5 Preview (Kuaishou)</title>
+      <link>https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access</link>
+      <guid isPermaLink="false">kuaishou-kling-4-5-preview</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Video</category>
+      <description>Type: Video. Maker: Kuaishou. Price: Price not published. Context: not published. A preview of Kuaishou&apos;s Kling 4.5 video model that generates up to 45 seconds in one pass with upgraded dialogue, music and sound effects, open to subscribers.</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra (OpenAI)</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <guid isPermaLink="false">openai-gpt-6-3-astra</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: OpenAI. Price: $8.00 input / $40.00 output per 1M tokens. Context: 1.1M tokens. OpenAI&apos;s flagship reasoning model for complex coding, visual design and research, which can take audio directly and inspect video through a tool.</description>
+    </item>
+    <item>
+      <title>Gemini Transcribe 1 (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-transcribe-1</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $1.25 input / $7.50 output per 1M tokens. Context: not published. Google&apos;s speech-to-text model for recordings of up to 8 hours, with word-level timestamps, speaker labels and support for up to 93 languages.</description>
+    </item>
+    <item>
+      <title>Gemini Transcribe Live 1 (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-transcribe-live-1</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $2.50 input / $15.00 output per 1M tokens. Context: not published. Google&apos;s low-latency streaming speech-to-text model on the Live API, supporting 88 languages.</description>
+    </item>
+    <item>
+      <title>FLUX 3.1 Video (Black Forest Labs)</title>
+      <link>https://bfl.ai/blog/flux-3-1-video</link>
+      <guid isPermaLink="false">black-forest-labs-flux-3-1-video</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Video</category>
+      <description>Type: Video. Maker: Black Forest Labs. Price: $0.12 per second of video. Context: not published. Black Forest Labs&apos; video model that combines images, clips and audio in one request to generate video with sound while keeping characters and products consistent.</description>
+    </item>
+    <item>
+      <title>Magenta RealTime 3 (Google DeepMind)</title>
+      <link>https://magenta.withgoogle.com/magenta-realtime-3</link>
+      <guid isPermaLink="false">google-magenta-realtime-3</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: Price not published. Context: not published. An open-weights music model from Google that listens to a live audio stream and plays along in real time as accompaniment.</description>
+    </item>
+    <item>
+      <title>Nano Banana 3 (Google DeepMind)</title>
+      <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+      <guid isPermaLink="false">google-nano-banana-3</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Image</category>
+      <description>Type: Image. Maker: Google DeepMind. Price: $1.50 input / $30.00 output per 1M tokens. Context: not published. Google&apos;s image generation and editing model with native transparency, layer decomposition and output up to 8K resolution.</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B (Alibaba Qwen)</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">alibaba-qwen4-35b-a3b</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Alibaba Qwen. Price: $0.06 input / $0.36 output per 1M tokens. Context: 1M tokens. Alibaba&apos;s open-weight Qwen4 mixture-of-experts model with 35B total and 3B active parameters, text, image and video inputs, and a native 1M-token context window.</description>
+    </item>
+    <item>
+      <title>FLUX 3.1 Image (Black Forest Labs)</title>
+      <link>https://bfl.ai/blog/flux-3-1</link>
+      <guid isPermaLink="false">black-forest-labs-flux-3-1-image</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Image</category>
+      <description>Type: Image. Maker: Black Forest Labs. Price: $0.015 per image. Context: not published. Black Forest Labs&apos; image generation and editing model built for speed, multiple reference images and mask-based edits.</description>
+    </item>
+    <item>
+      <title>Gemini 4 Live (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-4-live</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $3.00 input / $12.00 output per 1M tokens. Context: not published. Google&apos;s real-time multimodal audio model with fast default responses, optional thinking levels and Proactive Video.</description>
+    </item>
+    <item>
+      <title>Gemini 4 Live Translate (Google DeepMind)</title>
+      <link>https://ai.google.dev/gemini-api/docs/changelog</link>
+      <guid isPermaLink="false">google-gemini-4-live-translate</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Google DeepMind. Price: $3.50 input / $21.00 output per 1M tokens. Context: not published. Google&apos;s real-time speech-to-speech translation model covering more than 70 languages, with instant voice replication.</description>
+    </item>
+    <item>
+      <title>GLM-5.4 (Z.ai)</title>
+      <link>https://docs.z.ai/guides/llm/glm-5.4</link>
+      <guid isPermaLink="false">z-ai-glm-5-4</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Z.ai. Price: $1.40 input / $4.40 output per 1M tokens. Context: 1M tokens. Z.ai&apos;s open-weight flagship model and its first built on a Loop Transformer architecture, aimed at coding and agent tasks, with image and video input and a 1M-token context window.</description>
+    </item>
+    <item>
+      <title>Mistral Multimodal Embed (Clipstral) (Mistral AI)</title>
+      <link>https://mistral.ai/news/mistral-multimodal-embed/</link>
+      <guid isPermaLink="false">mistral-multimodal-embed</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Mistral AI. Price: Price not published. Context: not published. An open-weight 1.2B-parameter embedding model from Mistral AI that maps images, videos and multilingual text into one shared embedding space for retrieval.</description>
+    </item>
   </channel>
 </rss>
