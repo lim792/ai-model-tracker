@@ -886,5 +886,66 @@
     "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
     "pricing_source_url": null,
     "added": "2026-12-24"
+  },
+  {
+    "id": "tencent-hy4-1-flash",
+    "name": "Hy4.1 flash",
+    "maker": "Tencent",
+    "type": "Multimodal",
+    "release_date": "2026-12-24",
+    "summary": "Tencent Hy's open-weight flash model for frequent productivity work, with text and image inputs and a 1M-token context window.",
+    "openness": "Open weights",
+    "licence": "Tencent Hy License 1.0",
+    "parameters": "220B total, 12B active",
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1048576,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 0.07,
+      "output_usd": 0.281,
+      "notes": "Tencent Cloud TokenHub lists a cache-hit price of $0.003 per million tokens. Tencent's announcement gives the mainland price as 0.5 yuan input and 2 yuan output per million tokens, unchanged from Hy4 flash."
+    },
+    "availability": [
+      "API",
+      "App",
+      "Open weights download"
+    ],
+    "source_url": "https://news.qq.com/rain/a/20261224A09H9500",
+    "pricing_source_url": "https://www.tencentcloud.com/act/pro/tokenhub",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "vllm-semantic-router-mobius-1",
+    "name": "MOBIUS-1",
+    "maker": "vLLM Semantic Router",
+    "type": "Multimodal",
+    "release_date": "2026-12-24",
+    "summary": "An open 30B decision model that reads text, images, video or PDFs once and returns calibrated answers to many questions without generating text.",
+    "openness": "Open weights",
+    "licence": "Apache-2.0",
+    "parameters": "30B",
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [],
+    "context_window_tokens": 65536,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "API",
+      "Open weights download"
+    ],
+    "source_url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision",
+    "pricing_source_url": null,
+    "added": "2026-12-25"
   }
 ]
