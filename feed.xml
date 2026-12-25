@@ -5,8 +5,24 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hy4.1 flash (Tencent)</title>
+      <link>https://news.qq.com/rain/a/20261224A09H9500</link>
+      <guid isPermaLink="false">tencent-hy4-1-flash</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Tencent. Price: $0.07 input / $0.281 output per 1M tokens. Context: 1M tokens. Tencent Hy&apos;s open-weight flash model for frequent productivity work, with text and image inputs and a 1M-token context window.</description>
+    </item>
+    <item>
+      <title>MOBIUS-1 (vLLM Semantic Router)</title>
+      <link>https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision</link>
+      <guid isPermaLink="false">vllm-semantic-router-mobius-1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: vLLM Semantic Router. Price: Price not published. Context: 65.5K tokens. An open 30B decision model that reads text, images, video or PDFs once and returns calibrated answers to many questions without generating text.</description>
+    </item>
     <item>
       <title>Kimi K3.2 Flash (Moonshot AI)</title>
       <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
