@@ -5,8 +5,32 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HappyShrimp 2.0 (Alibaba)</title>
+      <link>https://help.aliyun.com/en/model-studio/happyshrimp-2-0</link>
+      <guid isPermaLink="false">alibaba-happyshrimp-2-0</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Voice</category>
+      <description>Type: Voice. Maker: Alibaba. Price: Price listed per song; figures not published. Context: not published. Alibaba&apos;s HappyShrimp 2.0 music model generates tracks from text or up to three reference audio clips, supports editing, and produces audio from 10 seconds to 10 minutes.</description>
+    </item>
+    <item>
+      <title>Ling-3.3-flash (Ant Group)</title>
+      <link>https://x.com/AntLingAGI/status/2136548667024883920</link>
+      <guid isPermaLink="false">inclusionai-ling-3-3-flash</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Ant Group. Price: $0.35 input / $1.40 output per 1M tokens. Context: 1M tokens. Ant Group&apos;s inclusionAI open-sourced Ling-3.3-flash, a native multimodal mixture-of-experts model with 560B total parameters, 25B active per token and a 1M-token context window.</description>
+    </item>
+    <item>
+      <title>llm-jp-4.2-8b-thinking (LLM-jp (NII))</title>
+      <link>https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/</link>
+      <guid isPermaLink="false">nii-llm-jp-4-2-8b-thinking</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Text</category>
+      <description>Type: Text. Maker: LLM-jp (NII). Price: Price not published. Context: 65.5K tokens. The National Institute of Informatics released llm-jp-4.2-8b-thinking, an open Japanese and English reasoning model of about 8.6 billion parameters.</description>
+    </item>
     <item>
       <title>Hy4.1 flash (Tencent)</title>
       <link>https://news.qq.com/rain/a/20261224A09H9500</link>
