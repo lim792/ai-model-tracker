@@ -947,5 +947,97 @@
     "source_url": "https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision",
     "pricing_source_url": null,
     "added": "2026-12-25"
+  },
+  {
+    "id": "inclusionai-ling-3-3-flash",
+    "name": "Ling-3.3-flash",
+    "maker": "Ant Group",
+    "type": "Multimodal",
+    "release_date": "2026-12-25",
+    "summary": "Ant Group's inclusionAI open-sourced Ling-3.3-flash, a native multimodal mixture-of-experts model with 560B total parameters, 25B active per token and a 1M-token context window.",
+    "openness": "Open weights",
+    "licence": "MIT",
+    "parameters": "560B total, 25B active",
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 1000000,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per 1M tokens",
+      "input_usd": 0.35,
+      "output_usd": 1.4,
+      "notes": "OpenRouter and ZenMux prices listed on Ant Ling's pricing page; cached input is $0.035 per million tokens. Direct Ling API prices are ¥2.20 input and ¥8.80 output per million tokens. The announcement said API access was coming soon."
+    },
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://x.com/AntLingAGI/status/2136548667024883920",
+    "pricing_source_url": "https://developer.ant-ling.com/en/docs/models/price/",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "alibaba-happyshrimp-2-0",
+    "name": "HappyShrimp 2.0",
+    "maker": "Alibaba",
+    "type": "Voice",
+    "release_date": "2026-12-25",
+    "summary": "Alibaba's HappyShrimp 2.0 music model generates tracks from text or up to three reference audio clips, supports editing, and produces audio from 10 seconds to 10 minutes.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "audio"
+    ],
+    "outputs": [
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": {
+      "unit": "per song",
+      "input_usd": null,
+      "output_usd": null,
+      "notes": "Alibaba Cloud Model Studio lists 0.2 yuan per track without reference audio and 0.4 yuan per track with reference audio. Input is not billed, and the price does not depend on duration."
+    },
+    "availability": [
+      "API",
+      "App"
+    ],
+    "source_url": "https://help.aliyun.com/en/model-studio/happyshrimp-2-0",
+    "pricing_source_url": "https://help.aliyun.com/en/model-studio/happyshrimp-2-0",
+    "added": "2026-12-26"
+  },
+  {
+    "id": "nii-llm-jp-4-2-8b-thinking",
+    "name": "llm-jp-4.2-8b-thinking",
+    "maker": "LLM-jp (NII)",
+    "type": "Text",
+    "release_date": "2026-12-25",
+    "summary": "The National Institute of Informatics released llm-jp-4.2-8b-thinking, an open Japanese and English reasoning model of about 8.6 billion parameters.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "8.59B",
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 65536,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
+    "pricing_source_url": null,
+    "added": "2026-12-26"
   }
 ]
