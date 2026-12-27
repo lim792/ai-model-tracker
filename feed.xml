@@ -5,8 +5,16 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ETA-RL-27B (OpenMOSS)</title>
+      <link>https://openmoss.ai/OpenETA-RL/</link>
+      <guid isPermaLink="false">openmoss-eta-rl-27b</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: OpenMOSS. Price: Price not published. Context: 262.1K tokens. OpenMOSS released ETA-RL-27B, an open-weight 27B multimodal robot-use agent fine-tuned from Qwen3.8-27B with reinforcement learning in simulation.</description>
+    </item>
     <item>
       <title>HappyShrimp 2.0 (Alibaba)</title>
       <link>https://help.aliyun.com/en/model-studio/happyshrimp-2-0</link>
