@@ -1039,5 +1039,32 @@
     "source_url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/",
     "pricing_source_url": null,
     "added": "2026-12-26"
+  },
+  {
+    "id": "openmoss-eta-rl-27b",
+    "name": "ETA-RL-27B",
+    "maker": "OpenMOSS",
+    "type": "Multimodal",
+    "release_date": "2026-12-26",
+    "summary": "OpenMOSS released ETA-RL-27B, an open-weight 27B multimodal robot-use agent fine-tuned from Qwen3.8-27B with reinforcement learning in simulation.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "27B",
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 262144,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://openmoss.ai/OpenETA-RL/",
+    "pricing_source_url": null,
+    "added": "2026-12-27"
   }
 ]
