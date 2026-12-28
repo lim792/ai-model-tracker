@@ -1066,5 +1066,31 @@
     "source_url": "https://openmoss.ai/OpenETA-RL/",
     "pricing_source_url": null,
     "added": "2026-12-27"
+  },
+  {
+    "id": "nii-sci-llm-jp-4-8b-thinking",
+    "name": "sci-llm-jp-4-8b-thinking",
+    "maker": "LLM-jp (NII)",
+    "type": "Text",
+    "release_date": "2026-12-27",
+    "summary": "The National Institute of Informatics released sci-llm-jp-4-8b-thinking, an open 8B reasoning model for academic work in Japanese and English.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "8B",
+    "inputs": [
+      "text"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": 65536,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
+    "pricing_source_url": null,
+    "added": "2026-12-28"
   }
 ]
