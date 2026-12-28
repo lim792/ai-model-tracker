@@ -5,8 +5,16 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>sci-llm-jp-4-8b-thinking (LLM-jp (NII))</title>
+      <link>https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking</link>
+      <guid isPermaLink="false">nii-sci-llm-jp-4-8b-thinking</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Text</category>
+      <description>Type: Text. Maker: LLM-jp (NII). Price: Price not published. Context: 65.5K tokens. The National Institute of Informatics released sci-llm-jp-4-8b-thinking, an open 8B reasoning model for academic work in Japanese and English.</description>
+    </item>
     <item>
       <title>ETA-RL-27B (OpenMOSS)</title>
       <link>https://openmoss.ai/OpenETA-RL/</link>
