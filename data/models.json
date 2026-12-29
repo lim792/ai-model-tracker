@@ -1092,5 +1092,142 @@
     "source_url": "https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking",
     "pricing_source_url": null,
     "added": "2026-12-28"
+  },
+  {
+    "id": "inclusionai-dt-ocr-1-0",
+    "name": "DT-OCR-1.0",
+    "maker": "Ant Digital Technologies",
+    "type": "Multimodal",
+    "release_date": "2026-12-28",
+    "summary": "Ant Digital Technologies released DT-OCR-1.0, an open 0.8B document model that recognises printed text, turns formulas into LaTeX and reconstructs tables.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "0.8B",
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [
+      "text"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+    "pricing_source_url": null,
+    "added": "2026-12-29"
+  },
+  {
+    "id": "vllm-semantic-router-mobius-1-flash",
+    "name": "MOBIUS-1 Flash",
+    "maker": "vLLM Semantic Router",
+    "type": "Multimodal",
+    "release_date": "2026-12-28",
+    "summary": "An open 9B decision model that reads text, images, video or PDFs and returns calibrated answers to many questions without generating prose.",
+    "openness": "Open weights",
+    "licence": "Apache-2.0",
+    "parameters": "9B",
+    "inputs": [
+      "text",
+      "image",
+      "video"
+    ],
+    "outputs": [],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "API",
+      "Open weights download"
+    ],
+    "source_url": "https://vllm-sr.ai/blog/mobius-1-flash",
+    "pricing_source_url": null,
+    "added": "2026-12-29"
+  },
+  {
+    "id": "dexmal-dm1-flash",
+    "name": "DM1-Flash",
+    "maker": "Dexmal",
+    "type": "Multimodal",
+    "release_date": "2026-12-28",
+    "summary": "Dexmal released DM1-Flash, an open 5B robot foundation model that combines reasoning and dexterous manipulation in one policy.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "5B",
+    "inputs": [
+      "text",
+      "image"
+    ],
+    "outputs": [],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://www.dexmal.com/blog/dm1-flash",
+    "pricing_source_url": null,
+    "added": "2026-12-29"
+  },
+  {
+    "id": "inclusionai-duo-1-2",
+    "name": "Duo 1.2",
+    "maker": "InclusionAI",
+    "type": "Multimodal",
+    "release_date": "2026-12-28",
+    "summary": "InclusionAI released the Duo 1.2 weights, a full-duplex audio-visual world model for real-time interaction that can keep generating video without visual degradation over long sessions.",
+    "openness": "Open weights",
+    "licence": "MiniMax H3 Community License Agreement",
+    "parameters": null,
+    "inputs": [
+      "audio",
+      "video"
+    ],
+    "outputs": [
+      "video",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "Open weights download"
+    ],
+    "source_url": "https://github.com/inclusionAI/Duo",
+    "pricing_source_url": null,
+    "added": "2026-12-29"
+  },
+  {
+    "id": "sand-ai-magi-2-5",
+    "name": "MAGI-2.5",
+    "maker": "Sand.ai",
+    "type": "Video",
+    "release_date": "2026-12-28",
+    "summary": "Sand.ai's MAGI-2.5 video model generates 1080p clips of up to 30 seconds with native audio, supports multiple references, and can edit or extend existing video.",
+    "openness": "Closed",
+    "licence": null,
+    "parameters": null,
+    "inputs": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "outputs": [
+      "video",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "App"
+    ],
+    "source_url": "https://higgsfield.ai/magi/2-5",
+    "pricing_source_url": null,
+    "added": "2026-12-29"
   }
 ]
