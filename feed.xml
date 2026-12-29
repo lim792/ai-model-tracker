@@ -5,8 +5,48 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DM1-Flash (Dexmal)</title>
+      <link>https://www.dexmal.com/blog/dm1-flash</link>
+      <guid isPermaLink="false">dexmal-dm1-flash</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Dexmal. Price: Price not published. Context: not published. Dexmal released DM1-Flash, an open 5B robot foundation model that combines reasoning and dexterous manipulation in one policy.</description>
+    </item>
+    <item>
+      <title>DT-OCR-1.0 (Ant Digital Technologies)</title>
+      <link>https://huggingface.co/inclusionAI/DT-OCR-1.0</link>
+      <guid isPermaLink="false">inclusionai-dt-ocr-1-0</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: Ant Digital Technologies. Price: Price not published. Context: not published. Ant Digital Technologies released DT-OCR-1.0, an open 0.8B document model that recognises printed text, turns formulas into LaTeX and reconstructs tables.</description>
+    </item>
+    <item>
+      <title>Duo 1.2 (InclusionAI)</title>
+      <link>https://github.com/inclusionAI/Duo</link>
+      <guid isPermaLink="false">inclusionai-duo-1-2</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: InclusionAI. Price: Price not published. Context: not published. InclusionAI released the Duo 1.2 weights, a full-duplex audio-visual world model for real-time interaction that can keep generating video without visual degradation over long sessions.</description>
+    </item>
+    <item>
+      <title>MAGI-2.5 (Sand.ai)</title>
+      <link>https://higgsfield.ai/magi/2-5</link>
+      <guid isPermaLink="false">sand-ai-magi-2-5</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Video</category>
+      <description>Type: Video. Maker: Sand.ai. Price: Price not published. Context: not published. Sand.ai&apos;s MAGI-2.5 video model generates 1080p clips of up to 30 seconds with native audio, supports multiple references, and can edit or extend existing video.</description>
+    </item>
+    <item>
+      <title>MOBIUS-1 Flash (vLLM Semantic Router)</title>
+      <link>https://vllm-sr.ai/blog/mobius-1-flash</link>
+      <guid isPermaLink="false">vllm-semantic-router-mobius-1-flash</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: vLLM Semantic Router. Price: Price not published. Context: not published. An open 9B decision model that reads text, images, video or PDFs and returns calibrated answers to many questions without generating prose.</description>
+    </item>
     <item>
       <title>sci-llm-jp-4-8b-thinking (LLM-jp (NII))</title>
       <link>https://huggingface.co/llm-jp/sci-llm-jp-4-8b-thinking</link>
