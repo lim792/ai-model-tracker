@@ -5,8 +5,16 @@
     <link>https://lim792.github.io/ai-model-tracker/</link>
     <description>New AI models across text, voice, image and video, with prices and specs</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://lim792.github.io/ai-model-tracker/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MiniCPM-o 5.5 (OpenBMB)</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">openbmb-minicpm-o-5-5</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Multimodal</category>
+      <description>Type: Multimodal. Maker: OpenBMB. Price: Price not published. Context: not published. OpenBMB&apos;s open-weight 35B-A3B full-duplex multimodal model listens to audio and watches video while speaking, reasoning and calling tools, and its weights were released on 29 December.</description>
+    </item>
     <item>
       <title>DM1-Flash (Dexmal)</title>
       <link>https://www.dexmal.com/blog/dm1-flash</link>
