@@ -1229,5 +1229,37 @@
     "source_url": "https://higgsfield.ai/magi/2-5",
     "pricing_source_url": null,
     "added": "2026-12-29"
+  },
+  {
+    "id": "openbmb-minicpm-o-5-5",
+    "name": "MiniCPM-o 5.5",
+    "maker": "OpenBMB",
+    "type": "Multimodal",
+    "release_date": "2026-12-29",
+    "summary": "OpenBMB's open-weight 35B-A3B full-duplex multimodal model listens to audio and watches video while speaking, reasoning and calling tools, and its weights were released on 29 December.",
+    "openness": "Open weights",
+    "licence": "Apache 2.0",
+    "parameters": "35B-A3B",
+    "inputs": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "outputs": [
+      "text",
+      "audio"
+    ],
+    "context_window_tokens": null,
+    "max_output_tokens": null,
+    "pricing": null,
+    "availability": [
+      "API",
+      "App",
+      "Open weights download"
+    ],
+    "source_url": "https://github.com/OpenBMB/MiniCPM-o",
+    "pricing_source_url": null,
+    "added": "2026-12-30"
   }
 ]
